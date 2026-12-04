@@ -46,4 +46,4 @@ Figma (prototype), Canva (deck), Google Sheets / Excel (survey data), Word (tear
 
 ## Contact
 
-Rudraksh Gupta · [your LinkedIn link] · [your email]
+Rudraksh Gupta · https://www.linkedin.com/in/rudrakshhgupta/ · rudraksh27octin@gmail.com
